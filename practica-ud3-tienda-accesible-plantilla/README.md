@@ -4,7 +4,7 @@ Nombre y apellidos: José Raúl Sánchez Serena
 
 ## Enlaces
 
-- Repositorio: [diw-UD3-tienda-accesible](https://github.com/JRaul-Code/diw-UD3-tienda-accesible)
+- Repositorio: https://github.com/JRaul-Code/diw-UD3-tienda-accesible
 - Página publicada (GitHub Pages): enlace pendiente de verificar.
 
 ## 0.5 Introducción
