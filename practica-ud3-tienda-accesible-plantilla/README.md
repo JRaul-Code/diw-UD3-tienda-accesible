@@ -218,23 +218,23 @@ Usé `<h1>` para el título, `<h2>` para las secciones y `<h3>` para los product
 
 Los niveles estaban desordenados. Ahora se puede recorrer la página por encabezados con un lector de pantalla.
 
-### Mejora 12
+### Mejora 12 · Zonas de la página y menú
 
 **Dónde**
 
-…
+`index.html`, cabecera, menú, contenido principal y pie de página.
 
 **Qué he cambiado**
 
-…
+Usé `<header>`, `<nav>`, `<main>` y `<footer>`. Enlacé cada opción del menú con su sección.
 
 **Criterio WCAG**
 
-…
+1.3.1 Información y relaciones (A).
 
 **Por qué**
 
-…
+El lector de pantalla puede identificar las zonas de la página y el menú lleva al apartado que eliges.
 
 ### Mejora 13
 
