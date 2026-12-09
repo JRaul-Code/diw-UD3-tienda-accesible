@@ -182,23 +182,23 @@ Puse un nombre claro al enlace del logo y describí el envase de cada aceite. De
 
 Antes, el logo se anunciaba como «logo.png» y las botellas no tenían descripción. Ahora el lector de pantalla puede identificar el enlace de inicio y describir los envases.
 
-### Mejora 10
+### Mejora 10 · Encabezados de la tabla de envíos
 
 **Dónde**
 
-…
+`index.html`, tabla «Gastos de envío».
 
 **Qué he cambiado**
 
-…
+Usé `<th scope="col">` para los títulos de columna y `<th scope="row">` para cada zona.
 
 **Criterio WCAG**
 
-…
+1.3.1 Información y relaciones (A).
 
 **Por qué**
 
-…
+Antes, los encabezados eran celdas normales. Ahora un lector de pantalla puede indicar, por ejemplo, que 7,90 € es el precio de envío a Baleares.
 
 ### Mejora 11
 
