@@ -128,23 +128,23 @@ Puse «Ver catálogo de aceites» y lo enlacé a la lista de productos. Cambié 
 
 Antes, «haz clic aquí» y «Más información» daban pocas pistas. Ahora se entiende qué puedes consultar, también al navegar con un lector de pantalla.
 
-### Mejora 7
+### Mejora 7 · Idioma de la página
 
 **Dónde**
 
-…
+`index.html`, etiqueta `<html>`.
 
 **Qué he cambiado**
 
-…
+Añadí `lang="es"` para indicar que la página está en español.
 
 **Criterio WCAG**
 
-…
+3.1.1 Idioma de la página (A).
 
 **Por qué**
 
-…
+Sin el idioma indicado, un lector de pantalla puede pronunciar mal el texto. Ahora sabe que debe leerlo en español.
 
 ### Mejora 8
 
