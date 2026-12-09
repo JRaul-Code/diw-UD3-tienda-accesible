@@ -164,23 +164,23 @@ Cambié «Document» por «Olivar de la Sierra – Tienda de aceite de oliva».
 
 El título anterior no identificaba la tienda. Ahora es más fácil encontrarla entre las pestañas abiertas o con un lector de pantalla.
 
-### Mejora 9
+### Mejora 9 · Textos alternativos de las imágenes
 
 **Dónde**
 
-…
+`index.html`, imágenes del logo, la portada y los productos.
 
 **Qué he cambiado**
 
-…
+Puse un nombre claro al enlace del logo y describí el envase de cada aceite. Dejé `alt=""` en la ilustración decorativa de la portada.
 
 **Criterio WCAG**
 
-…
+1.1.1 Contenido no textual (A).
 
 **Por qué**
 
-…
+Antes, el logo se anunciaba como «logo.png» y las botellas no tenían descripción. Ahora el lector de pantalla puede identificar el enlace de inicio y describir los envases.
 
 ### Mejora 10
 
