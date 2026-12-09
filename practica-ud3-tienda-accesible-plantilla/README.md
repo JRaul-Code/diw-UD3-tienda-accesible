@@ -74,23 +74,23 @@ Oscurecí el texto, los enlaces y los precios. En los botones, cambié las letra
 
 El texto claro costaba de leer. Ahora se distingue mejor, sobre todo para personas con baja visión.
 
-### Mejora 4
+### Mejora 4 · Etiquetas del formulario
 
 **Dónde**
 
-…
+`index.html`, formulario de contacto.
 
 **Qué he cambiado**
 
-…
+Puse una etiqueta visible sobre cada campo y la asocié con su `id`.
 
 **Criterio WCAG**
 
-…
+3.3.2 Etiquetas o instrucciones (A).
 
 **Por qué**
 
-…
+Antes, el nombre del campo desaparecía al escribir. Ahora sigue visible y el lector de pantalla puede anunciarlo.
 
 ### Mejora 5
 

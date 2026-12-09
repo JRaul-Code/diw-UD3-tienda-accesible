@@ -99,6 +99,7 @@ a { color: #526320; }
 
 /* Formulario */
 .formulario { display: flex; flex-direction: column; gap: 12px; width: 520px; }
+.formulario__campo label { display: block; margin-bottom: 4px; }
 .formulario__control {
   width: 100%;
   padding: 10px 12px;
@@ -106,10 +107,6 @@ a { color: #526320; }
   font-family: inherit;
   border: 1px solid #cccccc;
   border-radius: 6px;
-}
-.formulario__control::placeholder {
-  color: #595959;
-  opacity: 1;
 }
 .formulario__control--mensaje { height: 110px; resize: vertical; }
 .boton--enviar { align-self: flex-start; }
