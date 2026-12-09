@@ -126,6 +126,11 @@ a { color: #526320; }
   border-radius: 6px;
 }
 .formulario__control--mensaje { height: 110px; resize: vertical; }
+.formulario__control[aria-invalid="true"] { border-color: #9c2921; }
+.formulario__error,
+.formulario__estado { margin: 0; }
+.formulario__error { color: #9c2921; }
+.formulario__error:not(:empty) { margin-top: 4px; }
 .boton--enviar { align-self: flex-start; }
 
 /* Pie */

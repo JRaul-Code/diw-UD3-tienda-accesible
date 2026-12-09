@@ -272,23 +272,23 @@ Quité `maximum-scale=1` y `user-scalable=no` para permitir el zoom en el móvil
 
 Quien necesita ver el texto más grande ya puede ampliar la página en el móvil.
 
-### Mejora 15
+### Mejora 15 · Errores del formulario
 
 **Dónde**
 
-…
+`index.html` y `js/script.js`, formulario de contacto.
 
 **Qué he cambiado**
 
-…
+Marqué el nombre y el correo como obligatorios. Si falta un dato o el correo está mal escrito, aparece un aviso junto al campo y el foco va al primer error.
 
 **Criterio WCAG**
 
-…
+3.3.1 Identificación de errores (A).
 
 **Por qué**
 
-…
+El borde rojo y el aviso general daban pocas pistas. Ahora el mensaje indica qué corregir y el lector de pantalla puede leerlo junto al campo.
 
 ## 2. Retos extra (opcional)
 

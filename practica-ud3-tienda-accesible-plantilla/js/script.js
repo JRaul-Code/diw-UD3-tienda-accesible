@@ -12,26 +12,40 @@ function anadir(nombre) {
 function enviar(evento) {
   evento.preventDefault();
 
-  var nombre = document.getElementById('nombre');
-  var correo = document.getElementById('correo');
-  var campos = [nombre, correo];
-  var correcto = true;
+  const nombre = document.getElementById('nombre');
+  const correo = document.getElementById('correo');
+  const estado = document.getElementById('estado-formulario');
+  const errorNombre = nombre.value.trim() ? '' : 'Escribe tu nombre.';
+  let errorCorreo = '';
 
-  for (var i = 0; i < campos.length; i++) {
-    if (campos[i].value.trim() === '') {
-      campos[i].style.borderColor = 'red';
-      correcto = false;
+  if (!correo.value.trim()) {
+    errorCorreo = 'Escribe tu correo electrónico.';
+  } else if (correo.validity.typeMismatch) {
+    errorCorreo = 'Escribe un correo válido, por ejemplo, nombre@ejemplo.com.';
+  }
+
+  const errores = [[nombre, errorNombre], [correo, errorCorreo]];
+  let primerCampoInvalido = null;
+
+  for (const [campo, mensaje] of errores) {
+    const aviso = document.getElementById(campo.getAttribute('aria-describedby'));
+    aviso.textContent = mensaje;
+
+    if (mensaje) {
+      campo.setAttribute('aria-invalid', 'true');
+      primerCampoInvalido ??= campo;
     } else {
-      campos[i].style.borderColor = '';
+      campo.removeAttribute('aria-invalid');
     }
   }
 
-  if (!correcto) {
-    alert('Hay errores en el formulario');
+  if (primerCampoInvalido) {
+    estado.textContent = '';
+    primerCampoInvalido.focus();
     return;
   }
 
-  alert('Mensaje enviado');
+  estado.textContent = 'Formulario de prueba validado.';
 }
 
 document.querySelector('.formulario').addEventListener('submit', enviar);

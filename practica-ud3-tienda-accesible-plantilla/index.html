@@ -110,14 +110,16 @@
     </table>
 
     <h2 class="seccion__titulo" id="contacto">Contacto</h2>
-    <form class="formulario" action="#" method="post">
+    <form class="formulario" action="#" method="post" novalidate>
       <div class="formulario__campo">
-        <label for="nombre">Nombre</label>
-        <input class="formulario__control" type="text" id="nombre" name="nombre">
+        <label for="nombre">Nombre (obligatorio)</label>
+        <input class="formulario__control" type="text" id="nombre" name="nombre" required aria-describedby="error-nombre">
+        <p class="formulario__error" id="error-nombre"></p>
       </div>
       <div class="formulario__campo">
-        <label for="correo">Correo electrónico</label>
-        <input class="formulario__control" type="text" id="correo" name="correo">
+        <label for="correo">Correo electrónico (obligatorio)</label>
+        <input class="formulario__control" type="email" id="correo" name="correo" required aria-describedby="error-correo">
+        <p class="formulario__error" id="error-correo"></p>
       </div>
       <div class="formulario__campo">
         <label for="telefono">Teléfono</label>
@@ -128,6 +130,7 @@
         <textarea class="formulario__control formulario__control--mensaje" id="mensaje" name="mensaje"></textarea>
       </div>
       <button class="boton boton--enviar" type="submit">Enviar mensaje</button>
+      <p class="formulario__estado" id="estado-formulario" role="status"></p>
     </form>
 
   </main>
