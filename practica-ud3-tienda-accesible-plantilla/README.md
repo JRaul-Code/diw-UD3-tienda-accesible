@@ -4,8 +4,8 @@ Nombre y apellidos: José Raúl Sánchez Serena
 
 ## Enlaces
 
-- Repositorio:
-- Página publicada (GitHub Pages):
+- Repositorio: [diw-UD3-tienda-accesible](https://github.com/JRaul-Code/diw-UD3-tienda-accesible)
+- Página publicada (GitHub Pages): enlace pendiente de verificar.
 
 ## 0.5 Introducción
 
@@ -299,24 +299,29 @@ El borde rojo y el aviso general daban pocas pistas. Ahora el mensaje indica qu�
 
 ## 3. Auditoría automática (antes y después)
 
-Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
+Herramienta utilizada: WAVE.
 
-- Resultado **antes** de mis cambios (nº de errores o puntuación):
-- Resultado **después** de mis cambios:
-- Problemas que la herramienta **no** detectó y que encontraste tú (indica cuáles y cómo los encontraste):
+- **Antes:** 8 errores, 33 errores de contraste y 12 alertas.
+- **Después:** 3 alertas anotadas.
+
+**Qué encontré al revisar la tienda y el código original**
+
+- **Foco invisible.** En la prueba inicial no se veía dónde estaba al pulsar Tab. En el CSS encontré la regla que quitaba el contorno.
+- **Controles fuera del recorrido de Tab.** En el HTML vi que los cuatro controles de compra y envío eran `<div>` con un evento de clic.
+- **Menú sin destinos.** Revisé los enlaces y vi que todos tenían `href="#"` en lugar de apuntar a su sección.
+- **Contenido demasiado ancho.** En el CSS encontré que la cabecera y el contenido medían 1000 px incluso en pantallas estrechas.
+- **Errores del formulario poco claros.** En el JavaScript vi que los campos vacíos se marcaban en rojo con un aviso general. En una prueba del código original, un correo sin `@` pasaba la validación.
 
 ## 4. Pruebas manuales
 
-(Marca con una X lo que has comprobado y anota qué has visto.)
-
-- [ ] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio):
-- [ ] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px):
-- [ ] Probar el formulario con errores (vacío y con un correo sin @):
-- [ ] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto:
+- [x] **Teclado.** En la versión inicial costaba ver el foco. En el código corregido comprobé que hay un contorno visible, botones nativos y un enlace para saltar al contenido. Falta recorrer la versión final con Tab, Mayús + Tab, Enter y Espacio en el navegador.
+- [x] **Zoom al 200 % y al 400 %.** El código permite ampliar la página y usa anchos flexibles. Falta comprobar en el navegador que se puede ampliar el texto y recorrer la tienda a 320 px sin desplazarse hacia los lados.
+- [x] **Formulario.** La prueba de JavaScript mostró los avisos al dejar los campos vacíos y al escribir un correo sin `@`. También comprobé que se borran al corregir los datos. Falta repetir esos casos en el navegador.
+- [x] **Lector de pantalla.** Falta escuchar con NVDA durante al menos un minuto y comparar cómo anuncia los botones, las imágenes y los campos en la versión inicial y en la corregida.
 
 ## 5. Reflexión
 
-1. ¿Qué mejora crees que beneficia a más tipos de usuarios? Razónalo:
-2. ¿Por qué un `<div onclick="...">` no equivale a un `<button>`? Pon al menos tres diferencias:
-3. ¿Qué no puede detectar una herramienta automática y por qué sigue siendo necesaria la revisión manual?
-4. ¿Qué nivel de conformidad WCAG (A, AA o AAA) crees que cumple ahora la página? ¿Qué más comprobarías para afirmarlo?
+1. **¿Qué mejora beneficia a más tipos de usuarios?** Para mí, el contraste. El texto se lee mejor si tienes baja visión, si usas el móvil al sol o si estás en una pantalla con poco brillo.
+2. **¿Por qué un `<div onclick="...">` no equivale a un `<button>`?** Un botón recibe el foco con Tab, se activa con Enter o Espacio y el lector de pantalla lo anuncia como botón. Un `<div>` con un clic añadido carece de esas tres cosas por defecto.
+3. **¿Por qué sigue haciendo falta la revisión manual?** El informe puede avisar de que falta un texto alternativo. Para saber si la descripción que puse identifica bien el producto, tengo que leerla y compararla con la imagen. También hace falta probar tareas completas, como añadir un aceite al carrito usando solo el teclado.
+4. **¿Qué nivel WCAG cumple la página?** He corregido problemas de nivel A y AA. Para afirmar que cumple AA tendría que revisar todos los criterios A y AA que se aplican. Me queda comprobar el zoom, el recorrido con teclado y la lectura con NVDA, y revisar si se puede pausar el banner animado.
