@@ -146,23 +146,23 @@ Añadí `lang="es"` para indicar que la página está en español.
 
 Sin el idioma indicado, un lector de pantalla puede pronunciar mal el texto. Ahora sabe que debe leerlo en español.
 
-### Mejora 8
+### Mejora 8 · Título de la página
 
 **Dónde**
 
-…
+`index.html`, etiqueta `<title>`.
 
 **Qué he cambiado**
 
-…
+Cambié «Document» por «Olivar de la Sierra – Tienda de aceite de oliva».
 
 **Criterio WCAG**
 
-…
+2.4.2 Titulado de páginas (A).
 
 **Por qué**
 
-…
+El título anterior no identificaba la tienda. Ahora es más fácil encontrarla entre las pestañas abiertas o con un lector de pantalla.
 
 ### Mejora 9
 
