@@ -78,9 +78,10 @@ a { color: #526320; }
 .producto { border: 1px solid #dddddd; border-radius: 8px; padding: 16px; }
 .producto__imagen { display: block; width: 100%; height: auto; border-radius: 6px; }
 .producto__nombre { font-size: 18px; color: #2B3318; margin: 12px 0 4px; }
-.producto__descripcion { margin: 0 0 8px; font-size: 13px; }
+.producto__detalles { margin-bottom: 8px; font-size: 13px; }
+.producto__detalles summary { color: #526320; cursor: pointer; }
+.producto__descripcion { margin: 4px 0 0; }
 .producto__precio { margin: 0 0 8px; font-size: 20px; font-weight: bold; color: #8A570F; }
-.producto__enlace { display: block; margin-bottom: 12px; font-size: 13px; }
 
 .boton {
   display: inline-block;

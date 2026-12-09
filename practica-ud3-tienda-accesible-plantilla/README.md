@@ -110,23 +110,23 @@ Hice que el contenido se ajuste al ancho de la pantalla. En móvil, el menú pue
 
 Los anchos fijos podían dejar contenido fuera de la pantalla. Ahora se puede leer y usar la tienda en una pantalla estrecha sin desplazarse hacia los lados.
 
-### Mejora 6
+### Mejora 6 · Textos de enlace claros
 
 **Dónde**
 
-…
+`index.html`, enlace al catálogo y tarjetas de producto.
 
 **Qué he cambiado**
 
-…
+Puse «Ver catálogo de aceites» y lo enlacé a la lista de productos. Cambié «Más información» por una descripción que se puede abrir o cerrar y lleva el nombre de cada aceite.
 
 **Criterio WCAG**
 
-…
+2.4.4 Propósito de los enlaces (en contexto) (A).
 
 **Por qué**
 
-…
+Antes, «haz clic aquí» y «Más información» daban pocas pistas. Ahora se entiende qué puedes consultar, también al navegar con un lector de pantalla.
 
 ### Mejora 7
 
