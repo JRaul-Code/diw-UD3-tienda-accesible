@@ -92,23 +92,23 @@ Puse una etiqueta visible sobre cada campo y la asocié con su `id`.
 
 Antes, el nombre del campo desaparecía al escribir. Ahora sigue visible y el lector de pantalla puede anunciarlo.
 
-### Mejora 5
+### Mejora 5 · Página adaptable a pantallas estrechas
 
 **Dónde**
 
-…
+`styles/estilos.css`, cabecera, portada, productos, tabla y formulario.
 
 **Qué he cambiado**
 
-…
+Hice que el contenido se ajuste al ancho de la pantalla. En móvil, el menú puede ocupar varias líneas y los productos se apilan.
 
 **Criterio WCAG**
 
-…
+1.4.10 Reajuste del texto (AA).
 
 **Por qué**
 
-…
+Los anchos fijos podían dejar contenido fuera de la pantalla. Ahora se puede leer y usar la tienda en una pantalla estrecha sin desplazarse hacia los lados.
 
 ### Mejora 6
 

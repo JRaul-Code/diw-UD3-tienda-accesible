@@ -19,18 +19,23 @@ body {
 a { color: #526320; }
 
 /* Cabecera y menú */
+.cabecera,
+.principal {
+  width: min(calc(100% - 32px), 1000px);
+  margin: 0 auto;
+}
+
 .cabecera {
   display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
   justify-content: space-between;
   align-items: center;
-  width: 1000px;
-  margin: 0 auto;
   padding: 12px 0;
 }
 .cabecera__logo { display: block; width: 160px; height: auto; }
+.menu { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .menu__enlace {
-  display: inline-block;
-  margin-left: 20px;
   font-size: 15px;
   text-decoration: none;
   color: inherit;
@@ -52,8 +57,6 @@ a { color: #526320; }
 }
 
 /* Contenido */
-.principal { width: 1000px; margin: 0 auto; }
-
 .hero { position: relative; margin-top: 20px; }
 .hero__imagen { display: block; width: 100%; height: 300px; object-fit: cover; border-radius: 8px; }
 .hero__texto {
@@ -71,8 +74,8 @@ a { color: #526320; }
 .seccion__titulo { font-size: 22px; color: #2B3318; margin: 36px 0 14px; }
 
 /* Productos */
-.productos { display: flex; gap: 20px; }
-.producto { width: 320px; border: 1px solid #dddddd; border-radius: 8px; padding: 16px; }
+.productos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px; }
+.producto { border: 1px solid #dddddd; border-radius: 8px; padding: 16px; }
 .producto__imagen { display: block; width: 100%; height: auto; border-radius: 6px; }
 .producto__nombre { font-size: 18px; color: #2B3318; margin: 12px 0 4px; }
 .producto__descripcion { margin: 0 0 8px; font-size: 13px; }
@@ -98,7 +101,7 @@ a { color: #526320; }
 .tabla__fila--cabecera td { background: #2B3318; color: #ffffff; font-weight: bold; }
 
 /* Formulario */
-.formulario { display: flex; flex-direction: column; gap: 12px; width: 520px; }
+.formulario { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 520px; }
 .formulario__campo label { display: block; margin-bottom: 4px; }
 .formulario__control {
   width: 100%;
@@ -115,3 +118,16 @@ a { color: #526320; }
 .pie { margin-top: 48px; padding: 24px 0; background: #f2f2f2; text-align: center; }
 .pie__texto { margin: 0 0 4px; font-size: 12px; }
 .pie__enlace { color: inherit; }
+
+@media (max-width: 640px) {
+  .banner__texto {
+    display: block;
+    padding: 0 16px;
+    white-space: normal;
+    animation: none;
+  }
+
+  .hero__imagen { height: auto; }
+  .hero__texto { position: static; width: auto; padding: 16px 0 0; }
+  .tabla td { padding-inline: 8px; }
+}
