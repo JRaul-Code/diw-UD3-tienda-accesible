@@ -9,7 +9,9 @@ function anadir(nombre) {
 }
 
 // Valida el formulario de contacto
-function enviar() {
+function enviar(evento) {
+  evento.preventDefault();
+
   var nombre = document.getElementById('nombre');
   var correo = document.getElementById('correo');
   var campos = [nombre, correo];
@@ -31,3 +33,5 @@ function enviar() {
 
   alert('Mensaje enviado');
 }
+
+document.querySelector('.formulario').addEventListener('submit', enviar);

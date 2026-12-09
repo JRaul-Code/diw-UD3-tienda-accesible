@@ -38,23 +38,23 @@ Quité la regla que ocultaba el contorno del foco y añadí un estilo con `:focu
 
 Al pulsar Tab, el foco cambiaba de elemento sin una señal visible. El contorno permite a las personas que navegan con el teclado saber qué control pueden activar o en qué campo pueden escribir.
 
-### Mejora 2
+### Mejora 2 · Botones utilizables con el teclado
 
 **Dónde**
 
-…
+`index.html`, botones «Añadir al carrito» y «Enviar mensaje», y `js/script.js`, evento de envío del formulario.
 
 **Qué he cambiado**
 
-…
+Sustituí los cuatro `<div>` por botones nativos. Los tres botones del carrito usan `type="button"` y el del formulario usa `type="submit"`. Conecté la validación al evento `submit` del formulario.
 
 **Criterio WCAG**
 
-…
+2.1.1 Teclado (A).
 
 **Por qué**
 
-…
+Antes, Tab se saltaba estos controles porque eran elementos `<div>` con un evento de clic. Con botones nativos, las personas que navegan sin ratón pueden llegar a ellos con Tab y activarlos con Enter o Espacio. El lector de pantalla también los identifica como botones.
 
 ### Mejora 3
 
