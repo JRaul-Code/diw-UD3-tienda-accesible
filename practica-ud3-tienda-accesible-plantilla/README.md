@@ -16,42 +16,279 @@ Nombre y apellidos: José Raúl Sánchez Serena
 2. **Auditoría automática inicial.** Analiza la página original con axe DevTools, WAVE o Lighthouse. Anota en el apartado 3 la herramienta, la puntuación o el número de errores y qué problemas detectó. Guarda una captura en `capturas/antes.png`.
    - Problemas que señaló la herramienta: 8 errores, 33 contrast errors y 12 alertas.
 
-3. **Revisión manual del código.** Usa la tabla «Dónde buscar» del enunciado y revisa el HTML, el CSS y el JavaScript. Anota en el apartado 3 los problemas que encontraste y que la auditoría pasó por alto. Explica cómo comprobaste cada uno.
-   - Problema que encontré, archivo o elemento y cómo lo comprobé:
-
-4. **Corrección y commits.** Corrige un problema cada vez, comprueba el cambio en el navegador y haz un commit por mejora con un mensaje claro.
-   - Ejemplo de un commit que hice y cómo comprobé esa mejora: …
-
-5. **Registro de las mejoras.** Completa una fila del apartado 1 por cada mejora. Indica dónde estaba el problema, qué cambiaste, el número y nivel del criterio WCAG y a quién ayuda el cambio.
-   - Filas completadas: …
-
-6. **Auditoría final y pruebas manuales.** Repite la auditoría con la misma herramienta, apunta el resultado en el apartado 3 y guarda `capturas/despues.png`. Registra en el apartado 4 qué pasó al probar el teclado, el zoom, los errores del formulario y el lector de pantalla.
-   - Diferencia que observé entre el antes y el después: …
-
-7. **Reflexión y entrega.** Responde las cuatro preguntas del apartado 5. Revisa que el repositorio contiene la tienda corregida, el historial de commits, este README y las dos capturas.
-   - Enlace de entrega: …
-
 ## 1. Las 15 mejoras
 
-Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y el elemento (por ejemplo, `index.html`, etiqueta `<html>`). En «Por qué» explica el problema y a qué usuarios afecta, con tus palabras.
+Completa una ficha por cada mejora que apliques. Indica el archivo y el elemento, describe qué cambiaste y explica con tus palabras qué problema resolviste y a quién ayuda.
 
-| Nº  | Dónde | Qué he cambiado | Criterio WCAG (nº y nivel) | Por qué (problema y a quién ayuda) |
-| --- | ----- | --------------- | -------------------------- | ---------------------------------- |
-| 1   |       |                 |                            |                                    |
-| 2   |       |                 |                            |                                    |
-| 3   |       |                 |                            |                                    |
-| 4   |       |                 |                            |                                    |
-| 5   |       |                 |                            |                                    |
-| 6   |       |                 |                            |                                    |
-| 7   |       |                 |                            |                                    |
-| 8   |       |                 |                            |                                    |
-| 9   |       |                 |                            |                                    |
-| 10  |       |                 |                            |                                    |
-| 11  |       |                 |                            |                                    |
-| 12  |       |                 |                            |                                    |
-| 13  |       |                 |                            |                                    |
-| 14  |       |                 |                            |                                    |
-| 15  |       |                 |                            |                                    |
+### Mejora 1 · Foco visible al navegar con el teclado
+
+**Dónde**
+
+`styles/estilos.css`, regla `*:focus`.
+
+**Qué he cambiado**
+
+Quité la regla que ocultaba el contorno del foco y añadí un estilo con `:focus-visible` para que se vea qué enlace, botón o campo está seleccionado al navegar con el teclado.
+
+**Criterio WCAG**
+
+2.4.7 Foco visible (AA).
+
+**Por qué**
+
+Al pulsar Tab, el foco cambiaba de elemento sin una señal visible. El contorno permite a las personas que navegan con el teclado saber qué control pueden activar o en qué campo pueden escribir.
+
+### Mejora 2
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 3
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 4
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 5
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 6
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 7
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 8
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 9
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 10
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 11
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 12
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 13
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 14
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
+
+### Mejora 15
+
+**Dónde**
+
+…
+
+**Qué he cambiado**
+
+…
+
+**Criterio WCAG**
+
+…
+
+**Por qué**
+
+…
 
 ## 2. Retos extra (opcional)
 
