@@ -236,23 +236,23 @@ Usé `<header>`, `<nav>`, `<main>` y `<footer>`. Enlacé cada opción del menú 
 
 El lector de pantalla puede identificar las zonas de la página y el menú lleva al apartado que eliges.
 
-### Mejora 13
+### Mejora 13 · Saltar al contenido
 
 **Dónde**
 
-…
+`index.html`, primer enlace y contenido principal. `styles/estilos.css`, estilo del enlace.
 
 **Qué he cambiado**
 
-…
+Añadí «Saltar al contenido». Aparece al pulsar Tab y lleva el foco al contenido principal.
 
 **Criterio WCAG**
 
-…
+2.4.1 Evitar bloques (A).
 
 **Por qué**
 
-…
+Quien navega con el teclado puede saltarse el menú y llegar directamente al contenido.
 
 ### Mejora 14
 
