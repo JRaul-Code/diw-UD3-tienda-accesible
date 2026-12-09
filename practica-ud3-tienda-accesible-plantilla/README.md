@@ -200,23 +200,23 @@ Usé `<th scope="col">` para los títulos de columna y `<th scope="row">` para c
 
 Antes, los encabezados eran celdas normales. Ahora un lector de pantalla puede indicar, por ejemplo, que 7,90 € es el precio de envío a Baleares.
 
-### Mejora 11
+### Mejora 11 · Orden de los encabezados
 
 **Dónde**
 
-…
+`index.html`, título de la tienda, secciones y nombres de los aceites.
 
 **Qué he cambiado**
 
-…
+Usé `<h1>` para el título, `<h2>` para las secciones y `<h3>` para los productos.
 
 **Criterio WCAG**
 
-…
+1.3.1 Información y relaciones (A).
 
 **Por qué**
 
-…
+Los niveles estaban desordenados. Ahora se puede recorrer la página por encabezados con un lector de pantalla.
 
 ### Mejora 12
 
