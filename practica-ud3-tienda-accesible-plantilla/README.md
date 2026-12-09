@@ -9,26 +9,26 @@ Nombre y apellidos: José Raúl Sánchez Serena
 
 ## 0.5 Introducción
 
-1. **Exploración inicial.** Abre `index.html` en el navegador. Recorre la tienda primero con el ratón y luego solo con `Tab`, `Mayús + Tab`, `Enter` y `Espacio`. Fíjate en si ves el foco y si puedes añadir un producto al carrito y enviar el formulario.
+1. **Prueba inicial.** Recorre la tienda con el ratón y luego con el teclado. Comprueba si ves el foco y si puedes usar el carrito y el formulario.
    - Con el ratón: Pagina accesible sin problemas pero falta feedback visual al clikear por ejemplo en añadir un producto al carro.
    - Solo con el teclado: No funciona el sistema de tabulado por lo que es inaccesible sin raton.
 
-2. **Auditoría automática inicial.** Analiza la página original con axe DevTools, WAVE o Lighthouse. Anota en el apartado 3 la herramienta, la puntuación o el número de errores y qué problemas detectó. Guarda una captura en `capturas/antes.png`.
+2. **Auditoría inicial.** Usa axe DevTools, WAVE o Lighthouse. Anota la herramienta y el resultado en el apartado 3 y guarda la captura en `capturas/antes.png`.
    - Problemas que señaló la herramienta: 8 errores, 33 contrast errors y 12 alertas.
 
 ## 1. Las 15 mejoras
 
-Completa una ficha por cada mejora que apliques. Indica el archivo y el elemento, describe qué cambiaste y explica con tus palabras qué problema resolviste y a quién ayuda.
+Rellena una ficha por mejora. Indica dónde estaba el problema, qué cambiaste y a quién ayuda.
 
 ### Mejora 1 · Foco visible al navegar con el teclado
 
 **Dónde**
 
-`styles/estilos.css`, regla `*:focus`.
+`styles/estilos.css`, reglas de foco.
 
 **Qué he cambiado**
 
-Quité la regla que ocultaba el contorno del foco y añadí un estilo con `:focus-visible` para que se vea qué enlace, botón o campo está seleccionado al navegar con el teclado.
+Añadí un contorno visible al usar Tab.
 
 **Criterio WCAG**
 
@@ -36,17 +36,17 @@ Quité la regla que ocultaba el contorno del foco y añadí un estilo con `:focu
 
 **Por qué**
 
-Al pulsar Tab, el foco cambiaba de elemento sin una señal visible. El contorno permite a las personas que navegan con el teclado saber qué control pueden activar o en qué campo pueden escribir.
+Antes no se veía dónde estabas al pulsar Tab. Ahora puedes orientarte sin ratón.
 
 ### Mejora 2 · Botones utilizables con el teclado
 
 **Dónde**
 
-`index.html`, botones «Añadir al carrito» y «Enviar mensaje», y `js/script.js`, evento de envío del formulario.
+`index.html` y `js/script.js`, botones del carrito y del formulario.
 
 **Qué he cambiado**
 
-Sustituí los cuatro `<div>` por botones nativos. Los tres botones del carrito usan `type="button"` y el del formulario usa `type="submit"`. Conecté la validación al evento `submit` del formulario.
+Cambié los cuatro `<div>` por `<button>` y conecté «Enviar mensaje» a la validación del formulario.
 
 **Criterio WCAG**
 
@@ -54,25 +54,25 @@ Sustituí los cuatro `<div>` por botones nativos. Los tres botones del carrito u
 
 **Por qué**
 
-Antes, Tab se saltaba estos controles porque eran elementos `<div>` con un evento de clic. Con botones nativos, las personas que navegan sin ratón pueden llegar a ellos con Tab y activarlos con Enter o Espacio. El lector de pantalla también los identifica como botones.
+Antes, Tab se saltaba los botones. Ahora puedes llegar a ellos y activarlos con Enter o Espacio.
 
-### Mejora 3
+### Mejora 3 · Contraste del texto
 
 **Dónde**
 
-…
+`styles/estilos.css`, colores del texto.
 
 **Qué he cambiado**
 
-…
+Oscurecí el texto, los enlaces y los precios. En los botones, cambié las letras blancas por verde oscuro. El contraste pasó de **T2,85:1** a **7,00:1** en el texto gris y de **1,80:1** a **7,34:1** en los botones.
 
 **Criterio WCAG**
 
-…
+1.4.3 Contraste mínimo (AA).
 
 **Por qué**
 
-…
+El texto claro costaba de leer. Ahora se distingue mejor, sobre todo para personas con baja visión.
 
 ### Mejora 4
 
