@@ -254,23 +254,23 @@ Añadí «Saltar al contenido». Aparece al pulsar Tab y lleva el foco al conten
 
 Quien navega con el teclado puede saltarse el menú y llegar directamente al contenido.
 
-### Mejora 14
+### Mejora 14 · Permitir el zoom
 
 **Dónde**
 
-…
+`index.html`, etiqueta `<meta name="viewport">`.
 
 **Qué he cambiado**
 
-…
+Quité `maximum-scale=1` y `user-scalable=no` para permitir el zoom en el móvil.
 
 **Criterio WCAG**
 
-…
+1.4.4 Cambio de tamaño del texto (AA).
 
 **Por qué**
 
-…
+Quien necesita ver el texto más grande ya puede ampliar la página en el móvil.
 
 ### Mejora 15
 
